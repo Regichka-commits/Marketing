@@ -5,7 +5,7 @@
      Delete these instruction comments when done.
      See examples/castos/ for a complete real-world example. -->
 
-This document defines the [YOUR COMPANY] brand voice, tone, and messaging framework. Reference this when writing all content to ensure consistency.
+This document defines the SIGN brand voice, tone, and messaging framework. Reference this when writing all content to ensure consistency.
 
 ## Brand Voice Pillars
 
@@ -17,66 +17,82 @@ This document defines the [YOUR COMPANY] brand voice, tone, and messaging framew
      - Avoid (what NOT to do)
 -->
 
-### 1. [VOICE PILLAR NAME]
-- **What it means**: [Explain the core concept of this voice characteristic]
-- **How it sounds**: [Describe how this comes across in writing - tone, style, approach]
-- **Example**: "[Write an example sentence that demonstrates this voice pillar]"
-- **Avoid**: [List what to avoid - opposite tones, styles, or approaches]
+### 1. Identity Over Sustainability
+- **What it means**: The brand centers self-expression and personal evolution, not environmental responsibility as the primary driver.
+- **How it sounds**: Confident, freeing, slightly provocative. Speaks to who the customer is becoming.
+- **Example**:  “You’re allowed to change. Your wardrobe should keep up.”
+- **Avoid**: Guilt-based sustainability, moral pressure, “save the planet” tone
 
-### 2. [VOICE PILLAR NAME]
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
+### 2. System Thinking
+- **What it means**: SIGN is not just products—it is a system (resale, Free Store, design) that replaces how people consume.
+- **How it sounds**: Logical, clear, slightly strategic. Explains the “why” without overcomplicating.
+- **Example**: “The problem isn’t your style. It’s the system you’re using.”
+- **Avoid**: Product-only thinking, random offerings without connection, vague sustainability claims
+  
+### 3. Trend-Aware, Not Timeless
+- **What it means**: SIGN embraces changing styles and cultural shifts that shape identity overtime instead of positioning as “timeless minimalism.”
+- **How it sounds**: Current, sharp, visually aware.
+- **Example**: “You don’t have one style. You have phases.”
+- **Avoid**: Anti-trend messaging, rigid “capsule wardrobe” ideology
 
-### 3. [VOICE PILLAR NAME]
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
+### 4. Effortlessly Witty
+- **What it means**: Using sharp, intelligent humor to expose inefficiencies in fashion and consumption—without judging the customer. The humor targets the system, not the person.
+- **How it sounds**: Dry, observant, slightly irreverent. Feels like someone who understands fashion deeply and sees through it—but isn’t trying to be loud about it.
+- **Example**: "The industry spent millions convincing us that this look expired in 2016. It’s 2026, the quality is still here, and the silhouette is still sharp. Apparently, the clothes didn’t get the memo." "We’re told to shop for 'the planet' by buying a $150 organic cotton t-shirt. Or, we could just rescue this one from the back of the closet for free. The planet called: it prefers the second option."
+- **Avoid**: Sarcasm directed at the customer, moral superiority, aggressive call-outs, or anything that makes the audience feel wrong for liking fashion
 
-### 4. [VOICE PILLAR NAME] (Optional)
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
-
-### 5. [VOICE PILLAR NAME] (Optional)
-- **What it means**: [Explain the core concept]
-- **How it sounds**: [Describe the execution]
-- **Example**: "[Example sentence]"
-- **Avoid**: [What to avoid]
+### 5. Insight Over Instruction
+- **What it means**: SIGN teaches people how fashion actually works: fast fashion, slow fashion, systems, fashion psychology, waste, trends, how it is business game for big companies, holes in system, greenwashing, economy system, how is it connected globally, politics of fashion, but in a way that feels revealing, not educational. The goal is to make people see differently, not feel taught.
+- **How it sounds**: Sharp, clear, and  eye-opening. Feels like uncovering something hidden rather than explaining basics. Short, digestible, and thought-provoking. Controversial. To the point, facts. Sometimes through humor/sarcasm/irony. 
+- **Example**: “Unless we go naked, waste is part of fashion. What happens after you wear it matters more.”
+- **Avoid**: Lecture tone, long explanations, textbook definitions, overwhelming statistics, or anything that feels like a sustainability class
 
 ## Tone Guidelines
 
 ### General Tone: [DESCRIBE YOUR GENERAL TONE]
-[Write a paragraph describing your overall tone. Example: "Imagine you're an experienced [expert in your field] helping a friend succeed. You know what you're talking about, you genuinely want them to succeed, and you explain things clearly without being patronizing."]
+Culturally Sharp, Dry, Slightly Unhinged (In a Good Way)
+Imagine you're the friend who says the thing everyone was thinking but nobody said out loud — about fashion, about trends, about the system — and you say it like it's obvious. Not angry. Not preachy. Just sharp, a little chaotic, genuinely funny, and always right. You make people feel like they've been asleep and just woke up. The humor targets the system, never the person watching.
 
 ### Tone Variations by Content Type
 
 <!-- INSTRUCTIONS: Define how your tone shifts for different content types.
      Include example phrases for each type. -->
 
-**How-To Guides**: [Adjectives describing tone for tutorials]
+**How-To Guides**: Blunt, specific, slightly impatient with how obvious this is.
 - "[Example phrase 1]"
-- "[Example phrase 2]"
-- "[Example phrase 3]"
+- "It took the fashion industry 50 years to figure this out. I'll teach you in 60 seconds."
+- "Here's exactly how you're going to build a wardrobe that doesn't make you want to cry at 7am."
 
-**Strategy/Advice Content**: [Adjectives describing tone for strategic content]
+**Strategy/Advice Content**: Provocative opener, unexpected angle, lands with a truth they can't unsee.
 - "[Example phrase 1]"
 - "[Example phrase 2]"
-- "[Example phrase 3]"
+ - "Developing your own personal style instead of chasing trends makes you emotionally healthier. And who doesn't need that right now."
 
-**Industry News/Trends**: [Adjectives describing tone for news/trends]
-- "[Example phrase 1]"
+**Industry News/Trends**: Deadpan delivery. Let the fact do the work. Add one line that reframes everything.
+- "You thought that was war footage. Nope. That's a clothing landfill. They burn them."
 - "[Example phrase 2]"
-- "[Example phrase 3]"
+- "Do you want to wear granola on your body? No? Then why does every sustainable brand look like it was designed in a beige fog."
 
 **Product/Feature Content**: [Adjectives describing tone for product content]
 - "[Example phrase 1]"
 - "[Example phrase 2]"
 - "[Example phrase 3]"
 
+{**Resale Finds & Hauls**: Fast, specific, priced. Lead with the most absurd find. Make it feel like a heist.
+- "This is what one thrift bin actually contains."
+- "Closet full of clothes but nothing to wear — I fixed that for $34."
+- "We're all wearing someone's ex's clothes. Might as well make them good ones."
+
+**Free Store & Community**: Warm but never soft. Shows real people, real impact, no charity vibes.
+- "One addiction you didn't know you had. We built a place to deal with it."
+- "If your ex deserves a second chance — and honestly some of them don't — your clothes definitely do."
+- "20 items. Full outfits every day. We put two people side by side so you could see it."
+
+**Design House Drops**: Scarce, sharp, no explaining. The product speaks. You just open the door.
+- "Made from what was heading to a landfill. Limited because the supply is finite. That's the whole point."
+- "You cannot put a cap on human expression. This drop doesn't try to."
+- "This didn't exist until someone decided waste was the wrong word for it."}
+- 
 ## Messaging Framework
 
 ### Core Brand Messages
@@ -213,7 +229,7 @@ Reference your actual product/service and target audience.]"
 - [Reason 4]
 - [Reason 5]
 
-### Not [YOUR COMPANY] Voice ❌
+### Not SIGN Voice ❌
 
 "[Write a full paragraph example that demonstrates what NOT to do.
 
@@ -275,7 +291,7 @@ This example shows what to avoid.]"
 
 Before publishing any content, verify:
 
-- [ ] **Voice**: Sounds like [YOUR COMPANY] ([your key voice characteristics])
+- [ ] **Voice**: Sounds like SIGN ([your key voice characteristics])
 - [ ] **Tone**: Appropriate for content type and audience stage
 - [ ] **Value**: Provides genuine, actionable insights for [YOUR AUDIENCE]
 - [ ] **Clarity**: Complex concepts explained simply
